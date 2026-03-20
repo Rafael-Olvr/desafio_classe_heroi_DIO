@@ -19,7 +19,7 @@ class Heroi:
 
 # Entrada de dados do heroi
 nome = input("Digite o nome do seu herói: ")
-idade = int(input("Digite a idade do seu heói: "))
+idade = int(input("Digite a idade do seu herói: "))
 tipo = input("Digite o tipo do seu herói: ")
 
 #Criando o herói
